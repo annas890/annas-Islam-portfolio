@@ -10,6 +10,7 @@ import database from "../assets/certificates/Introduction to Modern Database Sys
 import learnathon from "../assets/certificates/Learn-A-Thon 2026.png";
 import linuxessentials from "../assets/certificates/Linux Essentials.png";
 import cppCertificate from "../assets/certificates/C++ Certificate.png";
+
 const certificates = [
   {
     title: "C++ Essentials",
@@ -135,7 +136,7 @@ function Certifications() {
                 </p>
 
                 <a
-                  href={certificate.pdf}
+                  href={`${import.meta.env.BASE_URL}${certificate.pdf.slice(1)}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="mt-5 inline-block self-start rounded-lg border border-cyan-500 px-4 py-2 text-xs font-semibold text-cyan-400 transition hover:bg-cyan-500 hover:text-slate-950 sm:mt-6 sm:px-5 sm:text-sm"
