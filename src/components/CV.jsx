@@ -49,7 +49,7 @@ function CV() {
 
           <div className="mt-7 flex flex-col justify-center gap-3 sm:mt-8 sm:flex-row sm:gap-4">
             <a
-              href="/documents/Annas_Islam (CV).pdf"
+              href={`${import.meta.env.BASE_URL}documents/Annas_Islam%20(CV).pdf`}
               target="_blank"
               rel="noopener noreferrer"
               className="rounded-lg bg-cyan-500 px-7 py-3 text-sm font-semibold text-slate-950 transition hover:bg-cyan-400 sm:text-base"
@@ -58,7 +58,7 @@ function CV() {
             </a>
 
             <a
-              href="/documents/Annas_Islam_CV.pdf"
+              href={`${import.meta.env.BASE_URL}documents/Annas_Islam%20(CV).pdf`}
               download="Annas_Islam (CV).pdf"
               className="rounded-lg border border-cyan-500 px-7 py-3 text-sm font-semibold text-cyan-400 transition hover:bg-cyan-500 hover:text-slate-950 sm:text-base"
             >
